@@ -6,9 +6,12 @@ source:
   committed_at: '2026-10-09T01:58:41Z'
   branch: main
 files:
+  NOTICE:
+    source: NOTICE
+    sha256: 54074824338d7475efb6ddc56dd08f67edc96a3f27176acaf3073d1f3e8b103a
   LICENSE:
     source: LICENSE
-    sha256: 20f050d81e7c7648d5ee90ba44b2a10bc90ac3750b00ea4b1225fe78f5d76bd5
+    sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
   ao/components.yml:
     source: ansible/ao/components.yml
     sha256: 5e7a5d4cc529b18716f3e9990a06d985ef4292c586161040513ba83449abc2e8
